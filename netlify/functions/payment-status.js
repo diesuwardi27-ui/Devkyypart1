@@ -1,4 +1,3 @@
-
 const json = (statusCode, data) => ({
   statusCode,
   headers: {
