@@ -1,9 +1,0 @@
-[build]
-  publish = "."
-  functions = "netlify/functions"
-
-[[redirects]]
-  from = "/webhooks/kipay"
-  to = "/.netlify/functions/kipay-webhook"
-  status = 200
-  force = true
